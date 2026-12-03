@@ -18,7 +18,8 @@ class googlesitemapgeneratorInfo
     static function info()
     {
         return array( 'name' => "Google Sitemap Extension",
-                      'version' => "3.0.0",
+                      'Version' => "3.0.0",
+                      'Official status' => "Community Project",
                       'copyright' => "Copyright (C) 2008 MEDIATA Communications GmbH",
                       'license' => "GNU General Public License v2.0"
                      );
